@@ -1,0 +1,1 @@
+Nur script.js, style.css und den Ordner Bilder hochladen. Vorhandene Raetsel- und Audio-Dateien nicht ersetzen. Datumssperre ab 1.–24. Dezember 2026, Europe/Berlin, ohne Ablaufdatum. Bestehende Spielstände bleiben erhalten.
