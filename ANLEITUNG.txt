@@ -1,0 +1,7 @@
+1. ZIP entpacken. Alle enthaltenen Dateien und Ordner in das Hauptverzeichnis des GitHub-Repositorys hochladen (Add file > Upload files > Commit changes).
+2. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+3. Webseite: https://handerslanger.github.io/Adventskalender/
+4. Editor: https://handerslanger.github.io/Adventskalender/admin.html
+5. Tag wählen, veröffentlichtes Rätsel laden oder Fragen eintragen. Vorschau testen, JSON herunterladen. Im GitHub-Ordner Raetsel die JSON-Datei mit gleichem Namen hochladen und committen.
+6. MP3 im Ordner Audio hochladen, z.B. tag01.mp3. Gleichnamige Datei ersetzt die alte. GitHub Browser-Upload maximal 25 MiB pro Datei.
+7. Tag 1 enthält ein Beispiel, Tage 2–24 sind leer. Datumssperre basiert auf Gerätezeit. Dateien und Lösungen sind öffentlich; kein echter Zugriffsschutz. Editor speichert nicht direkt auf GitHub. Vorschau spielt keine Audiodateien ab.

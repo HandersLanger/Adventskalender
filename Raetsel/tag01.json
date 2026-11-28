@@ -1,0 +1,47 @@
+{
+  "questions": [
+    {
+      "type": "text",
+      "question": "Welches Tier schnurrt?",
+      "answers": [
+        "Katze",
+        "Eine Katze"
+      ],
+      "letter": "K"
+    },
+    {
+      "type": "multiple",
+      "question": "Was fällt im Winter vom Himmel?",
+      "answers": [
+        "Schnee"
+      ],
+      "options": [
+        "Sand",
+        "Schnee",
+        "Konfetti"
+      ],
+      "letter": "I"
+    },
+    {
+      "type": "text",
+      "question": "Welche Farbe hat frischer Schnee?",
+      "answers": [
+        "weiß",
+        "weiss"
+      ],
+      "letter": "S"
+    },
+    {
+      "type": "text",
+      "question": "Wie heißt der Stern unseres Sonnensystems?",
+      "answers": [
+        "Sonne",
+        "Die Sonne"
+      ],
+      "letter": "S"
+    }
+  ],
+  "solution": "KISS",
+  "message": "Viel Spaß mit deiner Überraschung!",
+  "audio": "Audio/tag01.mp3"
+}
