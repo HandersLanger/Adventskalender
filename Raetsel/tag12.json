@@ -1,6 +1,107 @@
 {
-  "questions": [],
-  "solution": "",
-  "message": "",
-  "audio": "Audio/tag12.mp3"
+  "category": "Wie alles mit uns begann ❤️",
+  "solution": "HERZKLOPFEN",
+  "questions": [
+    {
+      "question": "Was hast du gedacht, als du mich zum ersten Mal gesehen hast?",
+      "letter": "H",
+      "feedback": "Richtig! Liebe auf den ersten Blick oder zumindest der Beginn einer gewissen Geschmacksverirrung. :D",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Wer von uns beiden hat den ersten Schritt gemacht?",
+      "letter": "E",
+      "feedback": "Richtig! Zum Glück hat sich wenigstens einer von uns getraut.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Was ist dir von unserem ersten Date besonders in Erinnerung geblieben?",
+      "letter": "R",
+      "feedback": "Richtig! Hättest du damals schon geahnt, was für ein verrücktes Abenteuer dich mit mir erwartet?",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Wo haben wir uns zum ersten Mal geküsst?",
+      "letter": "Z",
+      "feedback": "Richtig! Den würde ich übrigens jederzeit wiederholen. ❤️",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Was war dein schönster Moment in unserem ersten gemeinsamen Urlaub?",
+      "letter": "K",
+      "feedback": "Richtig! Der erste von hoffentlich noch unzähligen gemeinsamen Urlauben.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welchen Film haben wir als Erstes gemeinsam geschaut?",
+      "letter": "L",
+      "feedback": "Richtig! Mittlerweile könnten wir mit unseren gemeinsamen Film- und Serienabenden vermutlich ein eigenes Fernsehprogramm füllen.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "An welches meiner ersten Geschenke für dich erinnerst du dich besonders gut?",
+      "letter": "O",
+      "feedback": "Richtig! Dich zu überraschen gehört bis heute zu meinen absoluten Lieblingsbeschäftigungen.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Wann hast du zum ersten Mal gedacht, dass du mich liebst?",
+      "letter": "P",
+      "feedback": "Richtig! Eine der besten Entscheidungen deines Herzens. Zumindest meiner völlig unparteiischen Meinung nach.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welche meiner Eigenschaften hat dich damals am meisten begeistert?",
+      "letter": "F",
+      "feedback": "Richtig! Schön, dass meine hervorragenden Qualitäten entsprechend gewürdigt werden. :D",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Was würdest du deinem damaligen Ich über unsere gemeinsame Zukunft erzählen?",
+      "letter": "E",
+      "feedback": "Richtig! Und das Beste daran ist, dass ein großer Teil unserer Geschichte noch gar nicht geschrieben wurde.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Wenn du noch einmal ganz von vorne anfangen könntest, würdest du dich wieder für mich entscheiden?",
+      "letter": "N",
+      "feedback": "Richtig! Ich würde mich in jedem einzelnen Leben wieder für dich entscheiden. ❤️",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    }
+  ],
+  "audio": "Audio/tag12.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
 }

@@ -1,6 +1,71 @@
 {
-  "questions": [],
-  "solution": "",
-  "message": "",
-  "audio": "Audio/tag08.mp3"
+  "category": "Griechenland – Mythen und Erinnerungen",
+  "solution": "OLYMP",
+  "questions": [
+    {
+      "question": "Welcher griechische Gott herrscht über die Meere und gilt zugleich als Gott der Pferde?",
+      "letter": "O",
+      "feedback": "Richtig! Meer UND Pferde? Das klingt verdächtig nach deinem Lieblingsgott.",
+      "type": "multiple",
+      "options": [
+        "Hades",
+        "Hermes",
+        "Poseidon",
+        "Apollon"
+      ],
+      "answers": [
+        "Poseidon"
+      ]
+    },
+    {
+      "question": "Wie viele Köpfe besitzt der Höllenhund Kerberos in seiner bekanntesten Darstellung?",
+      "letter": "L",
+      "feedback": "Richtig! Drei Köpfe bedeuten natürlich auch dreimal so viele Streicheleinheiten.",
+      "type": "multiple",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "7"
+      ],
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "question": "Wie lautet die traditionelle griechische Bezeichnung für Griechenland?",
+      "letter": "Y",
+      "feedback": "Richtig! Wieder ein Stück näher an der griechischen Staatsbürgerschaft.",
+      "type": "multiple",
+      "options": [
+        "Hellas",
+        "Iberia",
+        "Anatolia",
+        "Thrakia"
+      ],
+      "answers": [
+        "Hellas"
+      ]
+    },
+    {
+      "question": "Welcher Moment unseres Griechenlandurlaubs ist dir besonders in Erinnerung geblieben?",
+      "letter": "M",
+      "feedback": "Genau das sind die Momente, für die sich jeder einzelne gefahrene Kilometer gelohnt hat. ❤️",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Was würdest du am liebsten noch einmal mit mir in Griechenland erleben?",
+      "letter": "P",
+      "feedback": "Sehr gute Wahl! Ich würde schon mal den Viano startklar machen. :D",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    }
+  ],
+  "audio": "Audio/tag08.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
 }

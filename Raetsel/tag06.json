@@ -1,6 +1,128 @@
 {
-  "questions": [],
-  "solution": "",
-  "message": "",
-  "audio": "Audio/tag06.mp3"
+  "category": "Weihnachtstraditionen aus aller Welt",
+  "solution": "NIKOLAUS",
+  "questions": [
+    {
+      "question": "In welchem heutigen Land liegt Myra, wo der heilige Nikolaus Bischof war?",
+      "letter": "N",
+      "feedback": "Richtig! Der Nikolaus kommt ursprünglich aus deutlich wärmeren Gefilden als gedacht.",
+      "type": "multiple",
+      "options": [
+        "Griechenland",
+        "Italien",
+        "Türkei",
+        "Israel"
+      ],
+      "answers": [
+        "Türkei"
+      ]
+    },
+    {
+      "question": "Wie heißt die Hexe, die in Italien traditionell Anfang Januar Geschenke bringt?",
+      "letter": "I",
+      "feedback": "Richtig! Eine Hexe, die Geschenke bringt? Bestimmt eine ehemalige Hufflepuff-Schülerin.",
+      "type": "multiple",
+      "options": [
+        "Baba Jaga",
+        "Befana",
+        "Morgana",
+        "Lucia"
+      ],
+      "answers": [
+        "Befana"
+      ]
+    },
+    {
+      "question": "Wie heißt die furchteinflößende Begleitfigur des Nikolaus im österreichischen Alpenraum?",
+      "letter": "K",
+      "feedback": "Richtig! Zum Glück warst du dieses Jahr natürlich ganz besonders artig. Oder?!",
+      "type": "multiple",
+      "options": [
+        "Knecht Ruprecht",
+        "Grinch",
+        "Krampus",
+        "Rübezahl"
+      ],
+      "answers": [
+        "Krampus"
+      ]
+    },
+    {
+      "question": "Wie viele Weihnachtsgesellen bringen in Island traditionell Geschenke?",
+      "letter": "O",
+      "feedback": "Richtig! 13 Weihnachtsgesellen und trotzdem muss ich deinen Adventskalender ganz alleine vorbereiten.",
+      "type": "multiple",
+      "options": [
+        "7",
+        "9",
+        "12",
+        "13"
+      ],
+      "answers": [
+        "13"
+      ]
+    },
+    {
+      "question": "Welche Fast-Food-Kette ist in Japan besonders mit dem traditionellen Weihnachtsessen verbunden?",
+      "letter": "L",
+      "feedback": "Richtig! Nach dem Haggis-Experiment verzichten wir aber lieber auf diese Tradition.",
+      "type": "multiple",
+      "options": [
+        "McDonald's",
+        "KFC",
+        "Burger King",
+        "Subway"
+      ],
+      "answers": [
+        "KFC"
+      ]
+    },
+    {
+      "question": "Wie wird der Nikolaus in den Niederlanden genannt?",
+      "letter": "A",
+      "feedback": "Richtig! Hauptsache, er findet auch den Weg zu deinen Schuhen.",
+      "type": "multiple",
+      "options": [
+        "Joulupukki",
+        "Père Noël",
+        "Sinterklaas",
+        "Tomte"
+      ],
+      "answers": [
+        "Sinterklaas"
+      ]
+    },
+    {
+      "question": "An welchem Dezembertag wird in Schweden traditionell das Luciafest gefeiert?",
+      "letter": "U",
+      "feedback": "Richtig! Skandinavien steht ja ohnehin noch auf unserer Abenteuerliste.",
+      "type": "multiple",
+      "options": [
+        "6.",
+        "12.",
+        "13.",
+        "21."
+      ],
+      "answers": [
+        "13."
+      ]
+    },
+    {
+      "question": "Welcher ungewöhnliche Gegenstand bringt Kindern in Katalonien traditionell Weihnachtsgeschenke?",
+      "letter": "S",
+      "feedback": "Richtig! Ein Holzscheit, das Geschenke kackt. Und du dachtest, ich hätte verrückte Ideen.",
+      "type": "multiple",
+      "options": [
+        "Ein singender Stein",
+        "Ein Holzscheit",
+        "Ein goldener Schuh",
+        "Eine sprechende Kartoffel"
+      ],
+      "answers": [
+        "Ein Holzscheit"
+      ]
+    }
+  ],
+  "audio": "Audio/tag06.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
 }

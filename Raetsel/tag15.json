@@ -1,6 +1,107 @@
 {
-  "questions": [],
-  "solution": "",
-  "message": "",
-  "audio": "Audio/tag15.mp3"
+  "category": "Wenn Wünsche wahr werden …",
+  "solution": "WUNSCHLISTE",
+  "questions": [
+    {
+      "question": "Wenn Geld keine Rolle spielen würde, wohin würdest du am liebsten mit mir reisen?",
+      "letter": "W",
+      "feedback": "Ich gucke schon mal, ob wir mit dem Viano hinkommen. Zur Not bauen wir ihm Schwimmflügel an. :D",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welchen Musiker würdest du am liebsten einmal live erleben?",
+      "letter": "U",
+      "feedback": "Aha! Diese Information wandert direkt in meine streng geheime Geschenkedatenbank.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches Tier würdest du am liebsten noch in unsere Familie aufnehmen?",
+      "letter": "N",
+      "feedback": "Na gut, dann sind wir uns ja einig. Ich würde sowieso jedes Tier aufnehmen. Irgendwann brauchen wir wohl einen eigenen Gnadenhof. :D",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welchen besonderen Wunsch würdest du dir gerne für deine Pferde erfüllen?",
+      "letter": "S",
+      "feedback": "Na dann muss ich wohl schon mal den Werkzeugkasten rausholen!",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welchen Raum müsste unser zukünftiges Traumhaus unbedingt haben?",
+      "letter": "C",
+      "feedback": "Eine Bibliothek, ein Pferdestall, ein Katzenzimmer … Bleibt eigentlich noch Platz für uns?",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "In welcher fiktiven Welt aus einem Buch, einem Film oder einer Serie würdest du gerne eine Woche verbringen?",
+      "letter": "H",
+      "feedback": "Solange du mich nicht gegen irgendeinen dahergelaufenen Dark-Romance-Typen eintauschst, komme ich mit!",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welche Fähigkeit würdest du gerne über Nacht erlernen können?",
+      "letter": "L",
+      "feedback": "Ich hätte übrigens gerne die Fähigkeit, Tierarztrechnungen verschwinden zu lassen.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches außergewöhnliche Erlebnis steht noch auf deiner persönlichen Bucketlist?",
+      "letter": "I",
+      "feedback": "Zack! Wieder ein Punkt mehr auf unserer gemeinsamen Bucketlist. Wir brauchen definitiv mehr Urlaub.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Was würdest du dir kaufen, wenn du morgen eine Million Euro gewinnen würdest?",
+      "letter": "S",
+      "feedback": "Eine Million Euro? Das sind verdächtig viele Bücher und sehr viele Pferde. :D",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welchen gemeinsamen Traum würdest du gerne innerhalb der nächsten fünf Jahre verwirklichen?",
+      "letter": "T",
+      "feedback": "Abgemacht! Machen wir aus diesem Traum eine gemeinsame Erinnerung. ❤️",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Wenn ich dir jetzt sofort einen einzigen Wunsch erfüllen könnte, welcher wäre das?",
+      "letter": "E",
+      "feedback": "Na toll, jetzt habe ich mir selbst eine Aufgabe gestellt. Aber was tut man nicht alles für seinen Sweetie? Ich liebe dich! ❤️",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    }
+  ],
+  "audio": "Audio/tag15.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
 }

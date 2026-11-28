@@ -1,6 +1,143 @@
 {
-  "questions": [],
-  "solution": "",
-  "message": "",
-  "audio": "Audio/tag11.mp3"
+  "category": "Ein Sofa, ein Lieferwagen und ein verrückter Schwiegervater",
+  "solution": "HEFFERNAN",
+  "questions": [
+    {
+      "question": "Wie lautet Dougs vollständiger Vorname in King of Queens?",
+      "letter": "H",
+      "feedback": "Richtig! Ein Mann, ein Sofa und ein Kühlschrank. Mehr braucht es manchmal nicht zum Glück.",
+      "type": "multiple",
+      "options": [
+        "Donald",
+        "Douglas",
+        "Dominic",
+        "Dennis"
+      ],
+      "answers": [
+        "Douglas"
+      ]
+    },
+    {
+      "question": "Für welchen Paketdienst arbeitet Doug?",
+      "letter": "E",
+      "feedback": "Richtig! Vermutlich der einzige Paketdienst mit mehr Mittagspausen als Zustellungen.",
+      "type": "multiple",
+      "options": [
+        "UPS",
+        "USPS",
+        "IPS",
+        "FedEx"
+      ],
+      "answers": [
+        "IPS"
+      ]
+    },
+    {
+      "question": "Wie lautet Carries ursprünglicher Vorname?",
+      "letter": "F",
+      "feedback": "Richtig! Jetzt wird es selbst für eingefleischte King-of-Queens-Fans interessant.",
+      "type": "multiple",
+      "options": [
+        "Samantha",
+        "Simone",
+        "Sandra",
+        "Susan"
+      ],
+      "answers": [
+        "Simone"
+      ]
+    },
+    {
+      "question": "Wie heißt die Hundesitterin, die dafür bezahlt wird, mit Arthur spazieren zu gehen?",
+      "letter": "F",
+      "feedback": "Richtig! Andere Menschen führen Hunde Gassi. Holly führt Arthur Gassi.",
+      "type": "multiple",
+      "options": [
+        "Kelly",
+        "Sara",
+        "Stephanie",
+        "Holly"
+      ],
+      "answers": [
+        "Holly"
+      ]
+    },
+    {
+      "question": "Wie lautet Spences Nachname?",
+      "letter": "E",
+      "feedback": "Richtig! Der heimliche König der Nerds.",
+      "type": "multiple",
+      "options": [
+        "Palmer",
+        "Olchin",
+        "O'Connor",
+        "Kaplan"
+      ],
+      "answers": [
+        "Olchin"
+      ]
+    },
+    {
+      "question": "Wie heißt die Ehefrau von Deacon?",
+      "letter": "R",
+      "feedback": "Richtig! Die vermutlich normalste Familie im gesamten Freundeskreis. Wobei die Messlatte nicht besonders hoch liegt.",
+      "type": "multiple",
+      "options": [
+        "Holly",
+        "Kelly",
+        "Veronica",
+        "Dorothy"
+      ],
+      "answers": [
+        "Kelly"
+      ]
+    },
+    {
+      "question": "Wie heißt Dougs Cousin, der von Kevin James' echtem Bruder gespielt wird?",
+      "letter": "N",
+      "feedback": "Richtig! Wenn man seinen Bruder schon mit zur Arbeit bringt, kann man ihm auch gleich eine eigene Rolle geben.",
+      "type": "multiple",
+      "options": [
+        "Richie",
+        "Spence",
+        "Danny",
+        "Lou"
+      ],
+      "answers": [
+        "Danny"
+      ]
+    },
+    {
+      "question": "Welche Eissorte ist Arthurs Lieblingseissorte in King of Queens?",
+      "letter": "A",
+      "feedback": "Richtig! Ich hoffe, du hast die Antwort auch in Arthurs Lautstärke ausgesprochen. DOUGLAS!!! :D",
+      "type": "multiple",
+      "options": [
+        "Pistazieneis",
+        "Schokoladeneis",
+        "LIIIIIMOOOONEEEENEEEEIS!!!",
+        "Erdbeereis"
+      ],
+      "answers": [
+        "LIIIIIMOOOONEEEENEEEEIS!!!"
+      ]
+    },
+    {
+      "question": "Wie viele Staffeln hat King of Queens insgesamt?",
+      "letter": "N",
+      "feedback": "Richtig! Neun Staffeln und trotzdem kann man immer wieder von vorne anfangen. ❤️",
+      "type": "multiple",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "answers": [
+        "9"
+      ]
+    }
+  ],
+  "audio": "Audio/tag11.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
 }

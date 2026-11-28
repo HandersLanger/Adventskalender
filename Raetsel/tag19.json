@@ -1,6 +1,116 @@
 {
-  "questions": [],
-  "solution": "",
-  "message": "",
-  "audio": "Audio/tag19.mp3"
+  "category": "Eine kleine Reise nach Mittelerde",
+  "solution": "GANDALF",
+  "questions": [
+    {
+      "question": "Welcher Zauberer trägt zunächst einen grauen und später einen weißen Umhang?",
+      "letter": "G",
+      "feedback": "Du kommst hier nicht vorbei! Na gut, du schon.",
+      "type": "multiple",
+      "options": [
+        "Saruman",
+        "Radagast",
+        "Gandalf",
+        "Dumbledore"
+      ],
+      "answers": [
+        "Gandalf"
+      ]
+    },
+    {
+      "question": "Wie heißt Frodos treuester Begleiter auf seiner Reise nach Mordor?",
+      "letter": "A",
+      "feedback": "Jeder Frodo braucht seinen Sam. Zum Glück habe ich dich. ❤️",
+      "type": "multiple",
+      "options": [
+        "Merry",
+        "Pippin",
+        "Sam",
+        "Bilbo"
+      ],
+      "answers": [
+        "Sam"
+      ]
+    },
+    {
+      "question": "Welchen Gegenstand muss Frodo in Der Herr der Ringe vernichten?",
+      "letter": "N",
+      "feedback": "Ein Ring, sie zu knechten … Klingt irgendwie auch nach einer Dark-Romance-Handlung.",
+      "type": "multiple",
+      "options": [
+        "Eine Krone",
+        "ein Schwert",
+        "ein Amulett",
+        "einen Ring"
+      ],
+      "answers": [
+        "einen Ring"
+      ]
+    },
+    {
+      "question": "In welchem Land befindet sich der Schicksalsberg?",
+      "letter": "D",
+      "feedback": "Ob wir da wohl auch mit dem Viano hinkommen?",
+      "type": "multiple",
+      "options": [
+        "Gondor",
+        "Mordor",
+        "Rohan",
+        "Auenland"
+      ],
+      "answers": [
+        "Mordor"
+      ]
+    },
+    {
+      "question": "Wie heißt der blonde Elb, der besonders gut mit Pfeil und Bogen umgehen kann?",
+      "letter": "A",
+      "feedback": "Ich hoffe, du hast die Frage nicht nur wegen seiner blonden Haare so schnell beantwortet.",
+      "type": "multiple",
+      "options": [
+        "Legolas",
+        "Aragorn",
+        "Gimli",
+        "Boromir"
+      ],
+      "answers": [
+        "Legolas"
+      ]
+    },
+    {
+      "question": "Welche Kreatur bezeichnet den Einen Ring als ihren „Schatz“?",
+      "letter": "L",
+      "feedback": "Mein Schaaaaaatz! Ich würde ja Süßi sagen! ❤️",
+      "type": "multiple",
+      "options": [
+        "Sauron",
+        "Ork",
+        "Gollum",
+        "Balrog"
+      ],
+      "answers": [
+        "Gollum"
+      ]
+    },
+    {
+      "question": "Schaust du 2027 die gesamte Trilogie mit deinem Lieblingsmenschen?",
+      "letter": "F",
+      "feedback": "Damit ist der Filmmarathon 2027 offiziell beschlossen. Ich freue mich schon darauf! ❤️",
+      "type": "multiple",
+      "options": [
+        "Ja!",
+        "Ja, natürlich!",
+        "Ja, sehr gerne!",
+        "Ja, sogar die Extended Editions!"
+      ],
+      "answers": [
+        "Ja!",
+        "Ja, natürlich!",
+        "Ja, sehr gerne!",
+        "Ja, sogar die Extended Editions!"
+      ]
+    }
+  ],
+  "audio": "Audio/tag19.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
 }

@@ -1,6 +1,176 @@
 {
-  "questions": [],
-  "solution": "",
-  "message": "",
-  "audio": "Audio/tag09.mp3"
+  "category": "Deine literarische Leidenschaft",
+  "solution": "DARKROMANCE",
+  "questions": [
+    {
+      "question": "Wie viele ungelesene Bücher darf man besitzen, bevor man keine neuen Bücher mehr kaufen sollte?",
+      "letter": "D",
+      "feedback": "Richtig! Der Kauf von Büchern und das Lesen von Büchern sind schließlich zwei völlig unterschiedliche Hobbys. Ich sollte wohl langsam anfangen, für unsere eigene Bibliothek zu sparen. ❤️",
+      "type": "multiple",
+      "options": [
+        "Es gibt keine Obergrenze!",
+        "Solange noch irgendwo Platz für ein Bücherregal ist, ist alles in Ordnung.",
+        "Ungelesene Bücher sind kein Problem, sondern eine Investition in die Zukunft.",
+        "Die Frage ist falsch gestellt. Man kann niemals genug Bücher haben!"
+      ],
+      "answers": [
+        "Es gibt keine Obergrenze!",
+        "Solange noch irgendwo Platz für ein Bücherregal ist, ist alles in Ordnung.",
+        "Ungelesene Bücher sind kein Problem, sondern eine Investition in die Zukunft.",
+        "Die Frage ist falsch gestellt. Man kann niemals genug Bücher haben!"
+      ]
+    },
+    {
+      "question": "Wie lautet der vollständige Name von Violet in Fourth Wing?",
+      "letter": "A",
+      "feedback": "Richtig! Willkommen im Reiterquadranten, My Lovey Love!",
+      "type": "multiple",
+      "options": [
+        "Violet Riorson",
+        "Violet Sorrengail",
+        "Violet Aetos",
+        "Violet Tauri"
+      ],
+      "answers": [
+        "Violet Sorrengail"
+      ]
+    },
+    {
+      "question": "Wie heißt der schwarze Drache, an den Violet gebunden ist?",
+      "letter": "R",
+      "feedback": "Richtig! Nein, wir werden unsere Pferdehaltung nicht um Drachen erweitern.",
+      "type": "multiple",
+      "options": [
+        "Codagh",
+        "Sgaeyl",
+        "Tairn",
+        "Cath"
+      ],
+      "answers": [
+        "Tairn"
+      ]
+    },
+    {
+      "question": "Als welche Drachenart wird Andarna bei ihrer ersten Begegnung mit Violet beschrieben?",
+      "letter": "K",
+      "feedback": "Richtig! Ich weiß genau, dass du Andarna sofort adoptieren würdest.",
+      "type": "multiple",
+      "options": [
+        "Dolchschwanz",
+        "Schwertschwanz",
+        "Morgensternschwanz",
+        "Federschwanz"
+      ],
+      "answers": [
+        "Federschwanz"
+      ]
+    },
+    {
+      "question": "Welche erste Siegelkraft entwickelt Violet durch ihre Verbindung mit Tairn?",
+      "letter": "R",
+      "feedback": "Richtig! Bei deinem Blick, wenn ich dich beim Lesen störe, bin ich mir sicher, dass du diese Fähigkeit ebenfalls besitzt.",
+      "type": "multiple",
+      "options": [
+        "Gedankenlesen",
+        "Blitze schleudern",
+        "Schattenkontrolle",
+        "Zeitmanipulation"
+      ],
+      "answers": [
+        "Blitze schleudern"
+      ]
+    },
+    {
+      "question": "Wie heißt Xadens Drache in der Fourth-Wing-Reihe?",
+      "letter": "O",
+      "feedback": "Richtig! Ich hoffe, dein Interesse gilt dem Drachen und nicht seinem Reiter. :D",
+      "type": "multiple",
+      "options": [
+        "Sgaeyl",
+        "Andarna",
+        "Feirge",
+        "Aotrom"
+      ],
+      "answers": [
+        "Sgaeyl"
+      ]
+    },
+    {
+      "question": "Wie heißt Violets älterer Bruder?",
+      "letter": "M",
+      "feedback": "Richtig! Du kennst dich in dieser Familie vermutlich besser aus als in meiner.",
+      "type": "multiple",
+      "options": [
+        "Liam",
+        "Dain",
+        "Ridoc",
+        "Brennan"
+      ],
+      "answers": [
+        "Brennan"
+      ]
+    },
+    {
+      "question": "Wie lautet der Name des Kriegskollegs, an dem Violet ausgebildet wird?",
+      "letter": "A",
+      "feedback": "Richtig! Ich würde vermutlich schon am Viadukt scheitern.",
+      "type": "multiple",
+      "options": [
+        "Aretia",
+        "Basgiath",
+        "Samara",
+        "Calldyr"
+      ],
+      "answers": [
+        "Basgiath"
+      ]
+    },
+    {
+      "question": "Wie nennt man das Trope, bei dem sich zwei anfängliche Feinde ineinander verlieben?",
+      "letter": "N",
+      "feedback": "Richtig! Zum Glück konnten wir den ersten Teil überspringen. ❤️",
+      "type": "multiple",
+      "options": [
+        "Forbidden Love",
+        "Forced Proximity",
+        "Enemies to Lovers",
+        "Second Chance"
+      ],
+      "answers": [
+        "Enemies to Lovers"
+      ]
+    },
+    {
+      "question": "Wofür steht die Abkürzung TBR in der Bücherwelt?",
+      "letter": "C",
+      "feedback": "Richtig! Auch bekannt als der Grund, warum wir irgendwann ein größeres Haus brauchen.",
+      "type": "multiple",
+      "options": [
+        "The Best Romance",
+        "To Be Read",
+        "Totally Book Related",
+        "Time Before Reading"
+      ],
+      "answers": [
+        "To Be Read"
+      ]
+    },
+    {
+      "question": "Wie bezeichnet man einen Charakter, dessen Handlungen sich moralisch nicht eindeutig als gut oder böse einordnen lassen?",
+      "letter": "E",
+      "feedback": "Richtig! Im Buch ein Traummann, im echten Leben ein Fall für die Polizei. :D",
+      "type": "multiple",
+      "options": [
+        "Golden Retriever",
+        "Anti-Romantic",
+        "Morally Grey",
+        "Green Flag"
+      ],
+      "answers": [
+        "Morally Grey"
+      ]
+    }
+  ],
+  "audio": "Audio/tag09.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
 }

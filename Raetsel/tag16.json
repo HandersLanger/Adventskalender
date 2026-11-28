@@ -1,6 +1,197 @@
 {
-  "questions": [],
-  "solution": "",
-  "message": "",
-  "audio": "Audio/tag16.mp3"
+  "category": "Der Soundtrack deines Lebens",
+  "solution": "LIEBLINGSLIED",
+  "questions": [
+    {
+      "question": "Wie lautet der bürgerliche Name von P!nk?",
+      "letter": "L",
+      "feedback": "P!nk klingt aber auch deutlich besser auf einem Konzertplakat.",
+      "type": "multiple",
+      "options": [
+        "Alicia Beth Morgan",
+        "Alecia Beth Moore",
+        "Alexandra Jane Moore",
+        "Ashley Beth Miller"
+      ],
+      "answers": [
+        "Alecia Beth Moore"
+      ]
+    },
+    {
+      "question": "Wie heißt der Ehemann von P!nk?",
+      "letter": "I",
+      "feedback": "Na, wenigstens ist er kein Dark-Romance-Protagonist. :D",
+      "type": "multiple",
+      "options": [
+        "Travis Barker",
+        "Tony Hawk",
+        "Carey Hart",
+        "Shaun White"
+      ],
+      "answers": [
+        "Carey Hart"
+      ]
+    },
+    {
+      "question": "Welchen Song veröffentlichte P!nk gemeinsam mit ihrer Tochter Willow?",
+      "letter": "E",
+      "feedback": "Ein wirklich schönes Lied. Da bekommt man direkt gute Laune.",
+      "type": "multiple",
+      "options": [
+        "Just Give Me a Reason",
+        "All I Know So Far",
+        "What About Us",
+        "Cover Me in Sunshine"
+      ],
+      "answers": [
+        "Cover Me in Sunshine"
+      ]
+    },
+    {
+      "question": "Mit welchem Song kritisiert Jax unrealistische Schönheitsideale der Modeindustrie?",
+      "letter": "B",
+      "feedback": "Und genau deshalb liebe ich dich so, wie du bist. ❤️",
+      "type": "multiple",
+      "options": [
+        "Cinderella Snapped",
+        "Victoria's Secret",
+        "90s Kids",
+        "Like My Father"
+      ],
+      "answers": [
+        "Victoria's Secret"
+      ]
+    },
+    {
+      "question": "Welcher Musiker singt den Song „I Wish You Cheated“?",
+      "letter": "L",
+      "feedback": "Manchmal braucht man einfach ein bisschen musikalischen Herzschmerz.",
+      "type": "multiple",
+      "options": [
+        "Lewis Capaldi",
+        "Alexander Stewart",
+        "James Arthur",
+        "Dean Lewis"
+      ],
+      "answers": [
+        "Alexander Stewart"
+      ]
+    },
+    {
+      "question": "Wie heißt das erste Studioalbum von P!nk?",
+      "letter": "I",
+      "feedback": "Das war übrigens im Jahr 2000. Sind wir etwa schon alt?!",
+      "type": "multiple",
+      "options": [
+        "M!ssundaztood",
+        "Try This",
+        "Can't Take Me Home",
+        "I'm Not Dead"
+      ],
+      "answers": [
+        "Can't Take Me Home"
+      ]
+    },
+    {
+      "question": "Welchen dieser Songs veröffentlichte Natalie Jane?",
+      "letter": "N",
+      "feedback": "Deine Spotify-Playlist hat sich offenbar tief in dein Gedächtnis eingebrannt.",
+      "type": "multiple",
+      "options": [
+        "ABCDEFU",
+        "Vampire",
+        "AVA",
+        "Flowers"
+      ],
+      "answers": [
+        "AVA"
+      ]
+    },
+    {
+      "question": "An welcher Castingshow nahm Jax 2015 teil?",
+      "letter": "G",
+      "feedback": "Zum Glück muss ich mich keiner Jury stellen, wenn ich für dich singe.",
+      "type": "multiple",
+      "options": [
+        "The Voice",
+        "American Idol",
+        "America's Got Talent",
+        "The X Factor"
+      ],
+      "answers": [
+        "American Idol"
+      ]
+    },
+    {
+      "question": "Mit welchem Sänger nahm P!nk „Just Give Me a Reason“ auf?",
+      "letter": "S",
+      "feedback": "Ein Duett wäre doch auch mal was für uns beide!",
+      "type": "multiple",
+      "options": [
+        "Ed Sheeran",
+        "Adam Levine",
+        "James Blunt",
+        "Nate Ruess"
+      ],
+      "answers": [
+        "Nate Ruess"
+      ]
+    },
+    {
+      "question": "Aus wie vielen Halbtonschritten besteht eine Oktave?",
+      "letter": "L",
+      "feedback": "Sehr gut! Damit hast du die Aufnahmeprüfung für meine Band bestanden.",
+      "type": "multiple",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "answers": [
+        "12"
+      ]
+    },
+    {
+      "question": "Welcher musikalische Tempobegriff steht für ein besonders langsames Tempo?",
+      "letter": "I",
+      "feedback": "Ungefähr das Tempo, in dem wir morgens im Urlaub aus dem Bett kommen. :D",
+      "type": "multiple",
+      "options": [
+        "Presto",
+        "Allegro",
+        "Largo",
+        "Vivace"
+      ],
+      "answers": [
+        "Largo"
+      ]
+    },
+    {
+      "question": "Welcher unglaublich talentierte, gut aussehende und bescheidene Sänger gibt regelmäßig Privatkonzerte für dich?",
+      "letter": "E",
+      "feedback": "Hervorragender Musikgeschmack! Autogramme, Privatkonzerte und persönliche Kuscheleinheiten gibt es jederzeit auf Anfrage.",
+      "type": "multiple",
+      "options": [
+        "Harry Styles",
+        "Ed Sheeran",
+        "Shawn Mendes",
+        "Dein Süßi"
+      ],
+      "answers": [
+        "Dein Süßi"
+      ]
+    },
+    {
+      "question": "Welches Lied verbindest du am meisten mit unserer Beziehung?",
+      "letter": "D",
+      "feedback": "Vielleicht sollten wir das Lied mal wieder gemeinsam hören, uns in den Arm nehmen und für einen Moment alles andere vergessen. ❤️",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    }
+  ],
+  "audio": "Audio/tag16.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
 }

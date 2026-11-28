@@ -1,6 +1,71 @@
 {
-  "questions": [],
-  "solution": "",
-  "message": "",
-  "audio": "Audio/tag22.mp3"
+  "category": "Unser ganz normaler Wahnsinn",
+  "solution": "ZUHAUSE",
+  "questions": [
+    {
+      "question": "Wer von uns beiden würde morgens am liebsten noch fünfmal auf die Schlummertaste drücken?",
+      "letter": "Z",
+      "feedback": "Aufstehen wird auch völlig überbewertet. Vor allem, wenn es neben einem noch so schön warm ist.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Wer von uns beiden schläft häufiger bei einem gemeinsamen Film- oder Serienabend ein?",
+      "letter": "U",
+      "feedback": "Hauptsache, am nächsten Abend müssen wir nicht wieder drei Folgen zurückspringen. :D",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Wer von uns beiden beansprucht mehr Platz im Bett, wenn man die Katzen nicht mitzählt?",
+      "letter": "H",
+      "feedback": "Eigentlich eine völlig sinnlose Frage. Das Bett gehört ohnehin den Katzen. Wir sind nur geduldete Gäste.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches von mir zubereitete Essen isst du am liebsten?",
+      "letter": "A",
+      "feedback": "Na gut, dann weiß ich ja, was demnächst wieder auf dem Speiseplan steht!",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welchen Satz oder Spruch hörst du von mir besonders häufig?",
+      "letter": "U",
+      "feedback": "Was?! Das sage ich doch gar nicht so oft! Oder etwa doch? :D",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welche meiner kleinen Macken treibt dich manchmal in den Wahnsinn?",
+      "letter": "S",
+      "feedback": "Das ist keine Macke! Das ist ein liebevoll ausgearbeitetes Persönlichkeitsmerkmal. ;)",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Was macht unser gemeinsames Zuhause für dich zu einem Zuhause?",
+      "letter": "E",
+      "feedback": "Für mich ist Zuhause keine Adresse. Zuhause ist dort, wo du bist. Wobei unsere kleine pelzige Großfamilie natürlich auch nicht fehlen darf. ❤️",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    }
+  ],
+  "audio": "Audio/tag22.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
 }

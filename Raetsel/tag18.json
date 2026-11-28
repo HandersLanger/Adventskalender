@@ -1,6 +1,203 @@
 {
-  "questions": [],
-  "solution": "",
-  "message": "",
-  "audio": "Audio/tag18.mp3"
+  "category": "Ein Alien mit menschlichen Problemen",
+  "solution": "AUSSERIRDISCH",
+  "questions": [
+    {
+      "question": "Welche menschliche Identität nimmt das Alien in Resident Alien an?",
+      "letter": "A",
+      "feedback": "Ein völlig unauffälliger menschlicher Name für einen völlig unauffälligen Menschen. Definitiv kein Alien.",
+      "type": "multiple",
+      "options": [
+        "Harry Henderson",
+        "Harry Vanderspeigle",
+        "Henry Vanderspeigle",
+        "Harold Cooper"
+      ],
+      "answers": [
+        "Harry Vanderspeigle"
+      ]
+    },
+    {
+      "question": "Wie heißt die Kleinstadt, in der die Serie hauptsächlich spielt?",
+      "letter": "U",
+      "feedback": "Patience bedeutet Geduld. Davon braucht man im Umgang mit Harry definitiv eine ganze Menge.",
+      "type": "multiple",
+      "options": [
+        "Hope",
+        "Harmony",
+        "Patience",
+        "Evergreen"
+      ],
+      "answers": [
+        "Patience"
+      ]
+    },
+    {
+      "question": "In welchem US-Bundesstaat liegt diese fiktive Kleinstadt?",
+      "letter": "S",
+      "feedback": "Na toll, wieder ein neues Ziel für unsere Roadtrip-Liste.",
+      "type": "multiple",
+      "options": [
+        "Montana",
+        "Alaska",
+        "Wyoming",
+        "Colorado"
+      ],
+      "answers": [
+        "Colorado"
+      ]
+    },
+    {
+      "question": "Wie heißt Harrys engste menschliche Vertraute?",
+      "letter": "S",
+      "feedback": "Ohne Asta wäre die Menschheit vermutlich schon längst Geschichte.",
+      "type": "multiple",
+      "options": [
+        "Asta",
+        "D'Arcy",
+        "Kate",
+        "Judy"
+      ],
+      "answers": [
+        "Asta"
+      ]
+    },
+    {
+      "question": "Wie lautet der Vorname des Sheriffs?",
+      "letter": "E",
+      "feedback": "Der wohl selbstbewussteste Sheriff der gesamten Menschheitsgeschichte.",
+      "type": "multiple",
+      "options": [
+        "Ben",
+        "Mike",
+        "Sam",
+        "Dan"
+      ],
+      "answers": [
+        "Mike"
+      ]
+    },
+    {
+      "question": "Welchen Spitznamen hat sich der Sheriff selbst gegeben?",
+      "letter": "R",
+      "feedback": "Bescheidenheit ist offensichtlich nicht seine größte Stärke. :D",
+      "type": "multiple",
+      "options": [
+        "Big Boss",
+        "Big Mike",
+        "Big Black",
+        "Big Sheriff"
+      ],
+      "answers": [
+        "Big Black"
+      ]
+    },
+    {
+      "question": "Welcher Junge kann Harrys wahre außerirdische Gestalt erkennen?",
+      "letter": "I",
+      "feedback": "Stell dir mal vor, unsere Katzen könnten ebenfalls Aliens erkennen. Wobei sie vermutlich selbst welche sind.",
+      "type": "multiple",
+      "options": [
+        "Ben",
+        "Bobby",
+        "Jake",
+        "Max"
+      ],
+      "answers": [
+        "Max"
+      ]
+    },
+    {
+      "question": "In welcher Sportart war D'Arcy früher eine erfolgreiche Athletin?",
+      "letter": "R",
+      "feedback": "Ich bleibe dann lieber unten an der Piste und passe auf den Glühwein auf.",
+      "type": "multiple",
+      "options": [
+        "Eiskunstlauf",
+        "Ski Alpin",
+        "Snowboarden",
+        "Biathlon"
+      ],
+      "answers": [
+        "Ski Alpin"
+      ]
+    },
+    {
+      "question": "Mithilfe welcher Fernsehserie lernt Harry die menschliche Sprache und Verhaltensweisen?",
+      "letter": "D",
+      "feedback": "Stell dir vor, Harry hätte stattdessen mit King of Queens gelernt, ein Mensch zu sein. DOUGLAS!!!",
+      "type": "multiple",
+      "options": [
+        "Grey's Anatomy",
+        "King of Queens",
+        "Law & Order",
+        "Dr. House"
+      ],
+      "answers": [
+        "Law & Order"
+      ]
+    },
+    {
+      "question": "Welcher Schauspieler verkörpert Harry in Resident Alien?",
+      "letter": "I",
+      "feedback": "Allein seine Gesichtsausdrücke verdienen einen eigenen Emmy.",
+      "type": "multiple",
+      "options": [
+        "Nathan Fillion",
+        "Steve Carell",
+        "Jim Parsons",
+        "Alan Tudyk"
+      ],
+      "answers": [
+        "Alan Tudyk"
+      ]
+    },
+    {
+      "question": "Wie heißt Max' beste Freundin, die ihm bei seinen Ermittlungen über Harry hilft?",
+      "letter": "S",
+      "feedback": "Wenn zwei Kinder kompetenter ermitteln als die örtliche Polizei …",
+      "type": "multiple",
+      "options": [
+        "Sahar",
+        "Sarah",
+        "Sophie",
+        "Maya"
+      ],
+      "answers": [
+        "Sahar"
+      ]
+    },
+    {
+      "question": "Wie lautet der Vorname des Bürgermeisters von Patience?",
+      "letter": "C",
+      "feedback": "Der wahrscheinlich überfordertste Bürgermeister der Welt.",
+      "type": "multiple",
+      "options": [
+        "Dan",
+        "Ben",
+        "Mike",
+        "David"
+      ],
+      "answers": [
+        "Ben"
+      ]
+    },
+    {
+      "question": "Was war Harrys ursprünglicher Auftrag auf der Erde?",
+      "letter": "H",
+      "feedback": "Zum Glück hat er seine Meinung geändert. Sonst hätten wir beide ja noch sechs verschlossene Türchen zurückgelassen. :D",
+      "type": "multiple",
+      "options": [
+        "Die Menschen erforschen",
+        "einen neuen Heimatplaneten finden",
+        "die Erde vor anderen Aliens beschützen",
+        "die gesamte Menschheit vernichten"
+      ],
+      "answers": [
+        "die gesamte Menschheit vernichten"
+      ]
+    }
+  ],
+  "audio": "Audio/tag18.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
 }

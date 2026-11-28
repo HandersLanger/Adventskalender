@@ -1,7 +1,7 @@
-1. ZIP entpacken. Alle enthaltenen Dateien und Ordner in das Hauptverzeichnis des GitHub-Repositorys hochladen (Add file > Upload files > Commit changes).
-2. Settings > Pages > Deploy from a branch > main > / (root) > Save.
-3. Webseite: https://handerslanger.github.io/Adventskalender/
-4. Editor: https://handerslanger.github.io/Adventskalender/admin.html
-5. Tag wählen, veröffentlichtes Rätsel laden oder Fragen eintragen. Vorschau testen, JSON herunterladen. Im GitHub-Ordner Raetsel die JSON-Datei mit gleichem Namen hochladen und committen.
-6. MP3 im Ordner Audio hochladen, z.B. tag01.mp3. Gleichnamige Datei ersetzt die alte. GitHub Browser-Upload maximal 25 MiB pro Datei.
-7. Tag 1 enthält ein Beispiel, Tage 2–24 sind leer. Datumssperre basiert auf Gerätezeit. Dateien und Lösungen sind öffentlich; kein echter Zugriffsschutz. Editor speichert nicht direkt auf GitHub. Vorschau spielt keine Audiodateien ab.
+ADVENTSKALENDER 2026 – UPDATE
+ZIP entpacken. In GitHub HandersLanger/Adventskalender die fünf Dateien index.html, script.js, style.css, admin.html, admin.js und den Ordner Raetsel mit allen 24 JSON-Dateien hochladen (Add file > Upload files), bestehende Dateien ersetzen, Commit changes. Audio und Bilder nicht löschen oder ersetzen. Die vorhandenen Pfade bleiben Audio/tag01.mp3 bis tag24.mp3 und Bilder/tag01.jpg bis tag24.jpg. Die URL und der QR-Code bleiben unverändert.
+Vorschau vor dem 1. Dezember: admin.html öffnen, Tag auswählen, veröffentlichtes Rätsel laden, Vorschau. Der Editor zeigt Lösungen und sollte Joan nicht gezeigt werden.
+Der Spielstand wird lokal im Browser gespeichert; diese finale Rätselversion startet mit einem neuen Spielstand. Freitext wird nicht dauerhaft gespeichert. Die Datumssperre nutzt die Berliner Zeitzone. GitHub Pages ist statisch: Dateien und Lösungen können technisch direkt aufgerufen werden; die Sperre gilt für die normale Oberfläche, nicht als Zugriffsschutz.
+Tests: JavaScript-Syntax und automatisierter Ablauf aller 218 Fragen mit simuliertem DOM, 24 Lösungswörtern, Fehlermeldungen, Fortschritt und Belohnungsfreigabe bestanden. Echter Browser-End-to-End-Test durch Umgebung blockiert. Bilder und MP3 liegen nicht lokal vor und wurden nicht getestet. Inhaltlicher Faktencheck anhand Modellwissen und punktueller externer Recherche; nicht jede Frage einzeln quellenbelegt. Reisebeginn 15. August/03:00 aus früherer Planung, bitte prüfen.
+
+NEU: test.html öffnet alle 24 Türchen und verwendet getrennten lokalen Testfortschritt. Nicht an Joan weitergeben. Die Seite ist öffentlich erreichbar; nach dem Test test.html aus GitHub löschen. Externe Bildvorschläge laufen über Unsplash CDN, bei Ladefehler bestehende Bilder/tagXX.jpg, sonst Farbverlauf. Einzelbilder konnten nicht im Netzwerk geprüft werden. Audio und Bilder nicht löschen.

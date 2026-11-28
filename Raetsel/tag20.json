@@ -1,6 +1,143 @@
 {
-  "questions": [],
-  "solution": "",
-  "message": "",
-  "audio": "Audio/tag20.mp3"
+  "category": "Eine Legende aus einer anderen Perspektive",
+  "solution": "EXCALIBUR",
+  "questions": [
+    {
+      "question": "Wie heißt die weibliche Hauptfigur der Netflix-Serie Cursed – Die Auserwählte?",
+      "letter": "E",
+      "feedback": "Eine Frau mit magischen Fähigkeiten und ihrem eigenen Willen. Kommt mir irgendwie bekannt vor. ;)",
+      "type": "multiple",
+      "options": [
+        "Morgana",
+        "Guinevere",
+        "Nimue",
+        "Igraine"
+      ],
+      "answers": [
+        "Nimue"
+      ]
+    },
+    {
+      "question": "Welchem magischen Volk gehört Nimue an?",
+      "letter": "X",
+      "feedback": "Wäre doch auch ein schönes Volk für unseren nächsten Minecraft-Spielstand.",
+      "type": "multiple",
+      "options": [
+        "Elben",
+        "Fey",
+        "Druiden",
+        "Walküren"
+      ],
+      "answers": [
+        "Fey"
+      ]
+    },
+    {
+      "question": "Welche Schauspielerin verkörpert Nimue?",
+      "letter": "C",
+      "feedback": "Von „Tote Mädchen lügen nicht“ zur Herrin vom See. Ein durchaus interessanter Karrierewechsel.",
+      "type": "multiple",
+      "options": [
+        "Emma Watson",
+        "Emilia Clarke",
+        "Katherine Langford",
+        "Millie Bobby Brown"
+      ],
+      "answers": [
+        "Katherine Langford"
+      ]
+    },
+    {
+      "question": "Wie heißt der Anführer der Roten Paladine?",
+      "letter": "A",
+      "feedback": "Selten hat man sich so sehr gewünscht, dass jemand einfach mal die Klappe hält.",
+      "type": "multiple",
+      "options": [
+        "König Uther",
+        "Vater Carden",
+        "Bruder Abel",
+        "Vater Lucius"
+      ],
+      "answers": [
+        "Vater Carden"
+      ]
+    },
+    {
+      "question": "Welche legendäre Figur der Artussage verbirgt sich hinter dem weinenden Mönch?",
+      "letter": "L",
+      "feedback": "Ein mysteriöser, düsterer Kämpfer mit einer tragischen Vergangenheit. Na, klingelt da dein Dark-Romance-Radar? :D",
+      "type": "multiple",
+      "options": [
+        "Galahad",
+        "Gawain",
+        "Tristan",
+        "Lancelot"
+      ],
+      "answers": [
+        "Lancelot"
+      ]
+    },
+    {
+      "question": "Wie heißt Nimues Mutter?",
+      "letter": "I",
+      "feedback": "Langsam glaube ich, du könntest die Serie selbst nacherzählen.",
+      "type": "multiple",
+      "options": [
+        "Lenore",
+        "Morgana",
+        "Celia",
+        "Igraine"
+      ],
+      "answers": [
+        "Lenore"
+      ]
+    },
+    {
+      "question": "Welcher berühmte Zauberer ist Nimues leiblicher Vater?",
+      "letter": "B",
+      "feedback": "Merlin als Vater? Da wäre die Erziehung vermutlich auch nicht ganz unkompliziert gewesen.",
+      "type": "multiple",
+      "options": [
+        "Gandalf",
+        "Merlin",
+        "Radagast",
+        "Salazar"
+      ],
+      "answers": [
+        "Merlin"
+      ]
+    },
+    {
+      "question": "Unter welchem Namen wird der kleine Junge mit dem Spitznamen Squirrel in Cursed enthüllt?",
+      "letter": "U",
+      "feedback": "Squirrel ist allerdings der deutlich niedlichere Name. :D",
+      "type": "multiple",
+      "options": [
+        "Gawain",
+        "Artus",
+        "Percival",
+        "Galahad"
+      ],
+      "answers": [
+        "Percival"
+      ]
+    },
+    {
+      "question": "Wie viele Folgen umfasst die einzige Staffel von Cursed?",
+      "letter": "R",
+      "feedback": "Zehn Folgen und dann einfach keine zweite Staffel?! Netflix, wir haben da noch eine Rechnung offen!",
+      "type": "multiple",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "answers": [
+        "10"
+      ]
+    }
+  ],
+  "audio": "Audio/tag20.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
 }

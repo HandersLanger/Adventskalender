@@ -1,6 +1,113 @@
 {
-  "questions": [],
-  "solution": "",
-  "message": "",
-  "audio": "Audio/tag14.mp3"
+  "category": "Deine Abschlussprüfung in Hogwarts",
+  "solution": "HORKRUX",
+  "questions": [
+    {
+      "question": "Wie lautet der vollständige Name von Albus Dumbledore?",
+      "letter": "H",
+      "feedback": "Richtig! Ich bin schon froh, wenn ich mir alle meine Passwörter merken kann.",
+      "type": "multiple",
+      "options": [
+        "Albus Percival Brian Wulfric Dumbledore",
+        "Albus Percival Wulfric Brian Dumbledore",
+        "Albus Wulfric Percival Brian Dumbledore",
+        "Albus Brian Percival Wulfric Dumbledore"
+      ],
+      "answers": [
+        "Albus Percival Wulfric Brian Dumbledore"
+      ]
+    },
+    {
+      "question": "Wie heißt der Hauself, dem der Mord an seiner Herrin durch Tom Riddle angehängt wurde?",
+      "letter": "O",
+      "feedback": "Richtig! Langsam glaube ich, du hast die Bücher nicht gelesen, sondern auswendig gelernt.",
+      "type": "multiple",
+      "options": [
+        "Winky",
+        "Kreacher",
+        "Hokey",
+        "Dobby"
+      ],
+      "answers": [
+        "Hokey"
+      ]
+    },
+    {
+      "question": "Wie lautet der Vorname von Sirius Blacks Mutter?",
+      "letter": "R",
+      "feedback": "Richtig! Der Stammbaum der Familie Black scheint dir keine Probleme zu bereiten.",
+      "type": "multiple",
+      "options": [
+        "Bellatrix",
+        "Druella",
+        "Irma",
+        "Walburga"
+      ],
+      "answers": [
+        "Walburga"
+      ]
+    },
+    {
+      "question": "Welcher der drei Peverell-Brüder erhielt der Legende nach den Elderstab?",
+      "letter": "K",
+      "feedback": "Richtig! Aber wehe, du benutzt den Elderstab, um mich beim nächsten Streit zum Schweigen zu bringen. :D",
+      "type": "multiple",
+      "options": [
+        "Antioch",
+        "Cadmus",
+        "Ignotus",
+        "Marvolo"
+      ],
+      "answers": [
+        "Antioch"
+      ]
+    },
+    {
+      "question": "Wofür stehen die Initialen R.A.B. auf dem Brief im falschen Horkrux-Medaillon?",
+      "letter": "R",
+      "feedback": "Richtig! Das Zaubereiministerium sucht bestimmt noch Nachwuchs für seine Ermittlungsabteilung.",
+      "type": "multiple",
+      "options": [
+        "Regulus Alastor Black",
+        "Regulus Arcturus Black",
+        "Regulus Alphard Black",
+        "Regulus Abraxas Black"
+      ],
+      "answers": [
+        "Regulus Arcturus Black"
+      ]
+    },
+    {
+      "question": "Von welcher Hexe erlangte Tom Riddle sowohl den Becher von Helga Hufflepuff als auch das Medaillon von Salazar Slytherin?",
+      "letter": "U",
+      "feedback": "Richtig! Als Hufflepuff hätte dich der Diebstahl des Bechers natürlich auch persönlich betroffen.",
+      "type": "multiple",
+      "options": [
+        "Bathilda Bagshot",
+        "Augusta Longbottom",
+        "Hepzibah Smith",
+        "Eileen Prince"
+      ],
+      "answers": [
+        "Hepzibah Smith"
+      ]
+    },
+    {
+      "question": "Wie lautet der Geburtsname der Mutter von Lord Voldemort?",
+      "letter": "X",
+      "feedback": "Richtig! 70 Punkte für Hufflepuff! 💛🖤 Ich glaube, ich muss langsam akzeptieren, dass ich mit einer Hexe zusammenlebe. ❤️",
+      "type": "multiple",
+      "options": [
+        "Morfin Gaunt",
+        "Merope Riddle",
+        "Merope Gaunt",
+        "Meredith Gaunt"
+      ],
+      "answers": [
+        "Merope Gaunt"
+      ]
+    }
+  ],
+  "audio": "Audio/tag14.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
 }

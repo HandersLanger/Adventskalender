@@ -1,6 +1,143 @@
 {
-  "questions": [],
-  "solution": "",
-  "message": "",
-  "audio": "Audio/tag04.mp3"
+  "category": "Die Welt der unendlichen Blöcke",
+  "solution": "MINECRAFT",
+  "questions": [
+    {
+      "question": "In welchem Biom findet man natürlich vorkommende Kirschbäume?",
+      "letter": "M",
+      "feedback": "Richtig! Der perfekte Standort für dein nächstes kleines Bauprojekt. Also ungefähr 200 × 200 Blöcke.",
+      "type": "multiple",
+      "options": [
+        "Blumenwald",
+        "Dunkler Wald",
+        "Kirschhain",
+        "Sonnenblumenebene"
+      ],
+      "answers": [
+        "Kirschhain"
+      ]
+    },
+    {
+      "question": "Mit welcher Pflanze kann man Bienen dazu bringen, einem zu folgen?",
+      "letter": "I",
+      "feedback": "Richtig! Ein weiteres Tier, das unbedingt bei uns einziehen muss.",
+      "type": "multiple",
+      "options": [
+        "Zuckerrohr",
+        "Bambus",
+        "Löwenzahn",
+        "Weizen"
+      ],
+      "answers": [
+        "Löwenzahn"
+      ]
+    },
+    {
+      "question": "Welche beiden Tiere muss man miteinander paaren, um ein Maultier zu erhalten?",
+      "letter": "N",
+      "feedback": "Richtig! Unsere Minecraft-Tierauffangstation wächst weiter.",
+      "type": "multiple",
+      "options": [
+        "Zwei Esel",
+        "Zwei Pferde",
+        "Pferd und Lama",
+        "Pferd und Esel"
+      ],
+      "answers": [
+        "Pferd und Esel"
+      ]
+    },
+    {
+      "question": "Wie viele Blöcke kann eine vollständig vergrößerte Minecraft-Karte pro Seite abbilden?",
+      "letter": "E",
+      "feedback": "Richtig! Für deinen durchschnittlichen Erkundungsspaziergang vermutlich immer noch zu klein.",
+      "type": "multiple",
+      "options": [
+        "512",
+        "1024",
+        "2048",
+        "4096"
+      ],
+      "answers": [
+        "2048"
+      ]
+    },
+    {
+      "question": "Welche Blume kann man aus Samen ziehen, die ein Sniffer ausgegraben hat?",
+      "letter": "C",
+      "feedback": "Richtig! Die nächste Dekoration für dein architektonisches Meisterwerk ist gesichert.",
+      "type": "multiple",
+      "options": [
+        "Blaue Orchidee",
+        "Fackellilie",
+        "Allium",
+        "Mohn"
+      ],
+      "answers": [
+        "Fackellilie"
+      ]
+    },
+    {
+      "question": "Wie viele verschiedene Holzarten aus der Oberwelt gibt es in Version 1.21.4, wenn Bambus mitgezählt wird?",
+      "letter": "R",
+      "feedback": "Richtig! Und natürlich brauchen wir von jeder Holzart mindestens eine Doppelkiste.",
+      "type": "multiple",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "answers": [
+        "10"
+      ]
+    },
+    {
+      "question": "Welcher Gegenstand verhindert, dass Kupferblöcke weiter oxidieren?",
+      "letter": "A",
+      "feedback": "Richtig! Denkmalschutz ist auch in Minecraft wichtig.",
+      "type": "multiple",
+      "options": [
+        "Honigflasche",
+        "Schleimball",
+        "Honigwabe",
+        "Glowstonestaub"
+      ],
+      "answers": [
+        "Honigwabe"
+      ]
+    },
+    {
+      "question": "Womit kann man Axolotl vermehren?",
+      "letter": "F",
+      "feedback": "Richtig! Wir haben zwar schon genug Tiere, aber einer geht bestimmt noch.",
+      "type": "multiple",
+      "options": [
+        "Roher Lachs",
+        "Eimer mit Tropenfisch",
+        "Seetang",
+        "Roher Kabeljau"
+      ],
+      "answers": [
+        "Eimer mit Tropenfisch"
+      ]
+    },
+    {
+      "question": "Welches Tier kann man mit einem Sattel ausrüsten und mithilfe einer Wirrpilzrute steuern?",
+      "letter": "T",
+      "feedback": "Richtig! Sogar im Nether findest du noch ein Tier, mit dem du dich anfreunden kannst.",
+      "type": "multiple",
+      "options": [
+        "Lama",
+        "Schwein",
+        "Kamel",
+        "Schreiter"
+      ],
+      "answers": [
+        "Schreiter"
+      ]
+    }
+  ],
+  "audio": "Audio/tag04.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
 }

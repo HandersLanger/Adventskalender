@@ -1,6 +1,152 @@
 {
-  "questions": [],
-  "solution": "",
-  "message": "",
-  "audio": "Audio/tag02.mp3"
+  "category": "Unser Urlaub im Land der Highland Coos",
+  "solution": "SCHOTTLAND",
+  "questions": [
+    {
+      "question": "Was ist das schottische Nationaltier?",
+      "letter": "S",
+      "feedback": "Richtig! Obwohl Puffins eindeutig die bessere Wahl gewesen wären!!!",
+      "type": "multiple",
+      "options": [
+        "Puffins!!!",
+        "Highland Coo",
+        "Einhorn",
+        "Steinadler"
+      ],
+      "answers": [
+        "Einhorn"
+      ]
+    },
+    {
+      "question": "Wie heißt der höchste Berg Schottlands?",
+      "letter": "C",
+      "feedback": "Sehr gut!",
+      "type": "multiple",
+      "options": [
+        "Ben Lomond",
+        "Ben Nevis",
+        "Snowdon",
+        "Ben Macdui"
+      ],
+      "answers": [
+        "Ben Nevis"
+      ]
+    },
+    {
+      "question": "Welches schottlandtypische Motiv möchtest du dir tätowieren lassen?",
+      "letter": "H",
+      "feedback": "Richtig! Eine flauschige Kuh für die Ewigkeit. Ich bin gespannt, wann es so weit ist!",
+      "type": "multiple",
+      "options": [
+        "Nessie",
+        "Distel",
+        "Highland Coo",
+        "Dudelsack"
+      ],
+      "answers": [
+        "Highland Coo"
+      ]
+    },
+    {
+      "question": "An welchem See soll Nessie leben?",
+      "letter": "O",
+      "feedback": "Vielleicht sehen wir Nessie beim nächsten Mal!",
+      "type": "multiple",
+      "options": [
+        "Loch Lomond",
+        "Loch Ness",
+        "Loch Tay",
+        "Loch Shiel"
+      ],
+      "answers": [
+        "Loch Ness"
+      ]
+    },
+    {
+      "question": "Auf welcher schottischen Insel befindet sich der märchenhafte Fairy Glen?",
+      "letter": "T",
+      "feedback": "Richtig! Fehlt eigentlich nur noch ein bisschen Feenstaub.",
+      "type": "multiple",
+      "options": [
+        "Mull",
+        "Lewis",
+        "Skye",
+        "Arran"
+      ],
+      "answers": [
+        "Skye"
+      ]
+    },
+    {
+      "question": "Welches schottische Viadukt ist aus den Harry-Potter-Filmen bekannt?",
+      "letter": "T",
+      "feedback": "Ab nach Hogwarts!",
+      "type": "multiple",
+      "options": [
+        "Forth Bridge",
+        "Glenfinnan Viaduct",
+        "Ribblehead Viaduct",
+        "Tay Bridge"
+      ],
+      "answers": [
+        "Glenfinnan Viaduct"
+      ]
+    },
+    {
+      "question": "Welche schottische Kostbarkeit hat dich zu einer vegetarischen Ausnahme ermutigt?",
+      "letter": "L",
+      "feedback": "Richtig! Selten war eine Ausnahme so wenig lohnenswert. Aber immerhin weißt du jetzt wieder, warum du Vegetarierin bist. 😂",
+      "type": "multiple",
+      "options": [
+        "Black Pudding",
+        "Haggis",
+        "Scotch Pie",
+        "Cullen Skink"
+      ],
+      "answers": [
+        "Haggis"
+      ]
+    },
+    {
+      "question": "Von welchem Schloss habe ich ein Kalenderfoto par excellence geschossen? :D",
+      "letter": "A",
+      "feedback": "Richtig! National Geographic hat sich leider immer noch nicht gemeldet.",
+      "type": "multiple",
+      "options": [
+        "Stirling Castle",
+        "Edinburgh Castle",
+        "Eilean Donan Castle",
+        "Balmoral Castle"
+      ],
+      "answers": [
+        "Eilean Donan Castle"
+      ]
+    },
+    {
+      "question": "Mit welchen Tieren haben wir in Schottland definitiv nicht gerechnet?",
+      "letter": "N",
+      "feedback": "Richtig! Damit haben wir wirklich nicht gerechnet. Was für ein unglaublicher Moment!",
+      "type": "multiple",
+      "options": [
+        "Robben",
+        "Puffins!!!",
+        "Delfinen",
+        "Highland Coo"
+      ],
+      "answers": [
+        "Delfinen"
+      ]
+    },
+    {
+      "question": "Welchen Ort unserer Schottlandreise würdest du am liebsten noch einmal mit mir besuchen?",
+      "letter": "D",
+      "feedback": "Genau den Ort hatte ich auch im Kopf! Na toll, jetzt habe ich wieder Fernweh. Wann fahren wir los? ❤️",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    }
+  ],
+  "audio": "Audio/tag02.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
 }
