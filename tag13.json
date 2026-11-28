@@ -1,0 +1,143 @@
+{
+  "category": "Zwei Abenteurer, ein Viano und ganz viel Straße",
+  "solution": "ZELTPLATZ",
+  "questions": [
+    {
+      "question": "An welchem Datum sind wir zu unserem großen Griechenland-Roadtrip aufgebrochen?",
+      "letter": "Z",
+      "feedback": "Richtig! Der Beginn unserer ganz persönlichen Europatournee.",
+      "type": "multiple",
+      "options": [
+        "13. August",
+        "14. August",
+        "15. August",
+        "16. August"
+      ],
+      "answers": [
+        "15. August"
+      ]
+    },
+    {
+      "question": "Um wie viel Uhr sind wir zu unserem Roadtrip aufgebrochen?",
+      "letter": "E",
+      "feedback": "Richtig! Andere Menschen gehen um diese Uhrzeit ins Bett. Wir fahren in den Urlaub. :D",
+      "type": "multiple",
+      "options": [
+        "01:00 Uhr",
+        "03:00 Uhr",
+        "05:00 Uhr",
+        "06:00 Uhr"
+      ],
+      "answers": [
+        "03:00 Uhr"
+      ]
+    },
+    {
+      "question": "In welchem Land haben wir auf der Hinreise zum ersten Mal übernachtet?",
+      "letter": "L",
+      "feedback": "Richtig! Die erste von vielen gemeinsamen Nächten auf unserem großen Abenteuer.",
+      "type": "multiple",
+      "options": [
+        "Tschechien",
+        "Österreich",
+        "Slowenien",
+        "Kroatien"
+      ],
+      "answers": [
+        "Tschechien"
+      ]
+    },
+    {
+      "question": "Wie viele verschiedene Länder haben wir auf unserem gesamten Roadtrip einschließlich Deutschland bereist oder durchfahren?",
+      "letter": "T",
+      "feedback": "Richtig! Deutschland, Tschechien, Kroatien, Slowenien, Montenegro, Albanien, Bosnien und Herzegowina, Griechenland, Italien und Österreich. Andere brauchen dafür mehrere Urlaube. Wir brauchen zwei Wochen.",
+      "type": "multiple",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "answers": [
+        "10"
+      ]
+    },
+    {
+      "question": "Wie viele Kilometer haben wir auf unserem gesamten Roadtrip zurückgelegt?",
+      "letter": "P",
+      "feedback": "Richtig! 6.294,5 Kilometer. Und jeden einzelnen davon würde ich wieder mit dir fahren. ❤️",
+      "type": "multiple",
+      "options": [
+        "5.794,5 km",
+        "6.094,5 km",
+        "6.294,5 km",
+        "6.594,5 km"
+      ],
+      "answers": [
+        "6.294,5 km"
+      ]
+    },
+    {
+      "question": "An welcher Landesgrenze wollte ich vor der Polizei „fliehen“?",
+      "letter": "L",
+      "feedback": "Richtig! Andere sammeln im Urlaub Souvenirs. Ich sammle beinahe internationale Haftbefehle. :D",
+      "type": "multiple",
+      "options": [
+        "Kroatien",
+        "Montenegro",
+        "Albanien",
+        "Bosnien und Herzegowina"
+      ],
+      "answers": [
+        "Albanien"
+      ]
+    },
+    {
+      "question": "Von welcher Hafenstadt aus haben wir die Fähre nach Italien genommen?",
+      "letter": "A",
+      "feedback": "Richtig! Sogar unser Viano durfte eine Kreuzfahrt machen.",
+      "type": "multiple",
+      "options": [
+        "Igoumenitsa",
+        "Patras",
+        "Durrës",
+        "Korfu"
+      ],
+      "answers": [
+        "Igoumenitsa"
+      ]
+    },
+    {
+      "question": "In welcher italienischen Hafenstadt sind wir mit der Fähre angekommen?",
+      "letter": "T",
+      "feedback": "Richtig! Mamma mia! Jetzt fehlt eigentlich nur noch eine Pizza.",
+      "type": "multiple",
+      "options": [
+        "Bari",
+        "Ancona",
+        "Brindisi",
+        "Venedig"
+      ],
+      "answers": [
+        "Bari"
+      ]
+    },
+    {
+      "question": "Welches berühmte deutsche Schloss haben wir auf unserem Rückweg besucht?",
+      "letter": "Z",
+      "feedback": "Richtig! Aber sind wir mal ehrlich: Das Schweriner Schloss ist 1000-mal schöner! Da sind wir uns wohl einig. :D",
+      "type": "multiple",
+      "options": [
+        "Schloss Sanssouci",
+        "Schloss Neuschwanstein",
+        "Schloss Hohenschwangau",
+        "Burg Eltz"
+      ],
+      "answers": [
+        "Schloss Neuschwanstein"
+      ]
+    }
+  ],
+  "audio": "Audio/tag13.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
+}

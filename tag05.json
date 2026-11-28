@@ -1,0 +1,128 @@
+{
+  "category": "Die magische Welt von Harry Potter",
+  "solution": "HOGWARTS",
+  "questions": [
+    {
+      "question": "Welche Nummer hat das Verlies in Gringotts, in dem der Stein der Weisen aufbewahrt wurde?",
+      "letter": "H",
+      "feedback": "Richtig! Du hast offenbar ein besseres Zahlengedächtnis als ich.",
+      "type": "multiple",
+      "options": [
+        "687",
+        "394",
+        "713",
+        "711"
+      ],
+      "answers": [
+        "713"
+      ]
+    },
+    {
+      "question": "Aus welchem Holz besteht Voldemorts Zauberstab?",
+      "letter": "O",
+      "feedback": "Richtig! Langsam wird mir dein Wissen über die dunklen Künste unheimlich.",
+      "type": "multiple",
+      "options": [
+        "Stechpalme",
+        "Eibe",
+        "Weißdorn",
+        "Ebenholz"
+      ],
+      "answers": [
+        "Eibe"
+      ]
+    },
+    {
+      "question": "Gegen welche Drachenart muss Fleur Delacour beim Trimagischen Turnier antreten?",
+      "letter": "G",
+      "feedback": "Richtig! Ich vermute, du hättest erst einmal versucht, den Drachen zu streicheln.",
+      "type": "multiple",
+      "options": [
+        "Ungarischer Hornschwanz",
+        "Chinesischer Feuerball",
+        "Schwedischer Kurzschnäuzler",
+        "Gemeiner Walisischer Grünling"
+      ],
+      "answers": [
+        "Gemeiner Walisischer Grünling"
+      ]
+    },
+    {
+      "question": "Wie heißt der Henker, der Seidenschnabel hinrichten soll?",
+      "letter": "W",
+      "feedback": "Richtig! Zum Glück hat Seidenschnabel überlebt. Sonst hätte ich mir deine Empörung anhören müssen.",
+      "type": "multiple",
+      "options": [
+        "Antonin Dolohow",
+        "Walden Macnair",
+        "Augustus Rookwood",
+        "Corban Yaxley"
+      ],
+      "answers": [
+        "Walden Macnair"
+      ]
+    },
+    {
+      "question": "Wie lautet der Vorname von Professor Slughorn?",
+      "letter": "A",
+      "feedback": "Richtig! Eine Einladung in den Slug-Club ist dir sicher.",
+      "type": "multiple",
+      "options": [
+        "Harold",
+        "Herbert",
+        "Horace",
+        "Hector"
+      ],
+      "answers": [
+        "Horace"
+      ]
+    },
+    {
+      "question": "Wer war unmittelbar vor Albus Dumbledore Schulleiter von Hogwarts?",
+      "letter": "R",
+      "feedback": "Richtig! Hast du heimlich einen Abschluss in Hogwarts gemacht?",
+      "type": "multiple",
+      "options": [
+        "Phineas Nigellus Black",
+        "Galatea Merrythought",
+        "Armando Dippet",
+        "Everard"
+      ],
+      "answers": [
+        "Armando Dippet"
+      ]
+    },
+    {
+      "question": "Wie heißt der Hauself der Familie Crouch?",
+      "letter": "T",
+      "feedback": "Richtig! B.ELFE.R. wäre stolz auf dich.",
+      "type": "multiple",
+      "options": [
+        "Dobby",
+        "Kreacher",
+        "Hokey",
+        "Winky"
+      ],
+      "answers": [
+        "Winky"
+      ]
+    },
+    {
+      "question": "Welche Gestalt hat der Patronus von Kingsley Shacklebolt?",
+      "letter": "S",
+      "feedback": "Richtig! 10 Punkte für Hufflepuff! 💛🖤 Dein Hogwarts-Brief ist bestimmt nur auf dem Postweg verloren gegangen.",
+      "type": "multiple",
+      "options": [
+        "Wolf",
+        "Adler",
+        "Luchs",
+        "Löwe"
+      ],
+      "answers": [
+        "Luchs"
+      ]
+    }
+  ],
+  "audio": "Audio/tag05.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
+}

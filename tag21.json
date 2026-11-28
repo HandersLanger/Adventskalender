@@ -1,0 +1,110 @@
+{
+  "category": "Die Welt wartet auf uns",
+  "solution": "FERNWEH",
+  "questions": [
+    {
+      "question": "In welchem Land kann man die berühmten Pferde der Camargue in naturnaher Haltung beobachten?",
+      "letter": "F",
+      "feedback": "Ich sehe uns schon stundenlang irgendwo stehen und Pferde beobachten. Und ich wäre genauso begeistert wie du.",
+      "type": "multiple",
+      "options": [
+        "Portugal",
+        "Italien",
+        "Frankreich",
+        "Spanien"
+      ],
+      "answers": [
+        "Frankreich"
+      ]
+    },
+    {
+      "question": "In welchem Land wurden die Landschaftsaufnahmen für die Herr-der-Ringe-Trilogie hauptsächlich gedreht?",
+      "letter": "E",
+      "feedback": "Nachdem du dich ja bereits zum Filmmarathon 2027 verpflichtet hast, wäre das doch die logische Fortsetzung. :D",
+      "type": "multiple",
+      "options": [
+        "Australien",
+        "Island",
+        "Neuseeland",
+        "Kanada"
+      ],
+      "answers": [
+        "Neuseeland"
+      ]
+    },
+    {
+      "question": "In welchem Land befindet sich die berühmte Felsenstadt Petra?",
+      "letter": "R",
+      "feedback": "Sieht aus wie eine Filmkulisse und ist tatsächlich echt. Die Welt hat schon ein paar ziemlich beeindruckende Ecken.",
+      "type": "multiple",
+      "options": [
+        "Ägypten",
+        "Jordanien",
+        "Marokko",
+        "Türkei"
+      ],
+      "answers": [
+        "Jordanien"
+      ]
+    },
+    {
+      "question": "Welches europäische Land ist besonders für seine Geysire, Vulkane und schwarzen Sandstrände bekannt?",
+      "letter": "N",
+      "feedback": "Pack die Wanderschuhe ein! Und sicherheitshalber auch drei verschiedene Wetterjacken.",
+      "type": "multiple",
+      "options": [
+        "Irland",
+        "Finnland",
+        "Norwegen",
+        "Island"
+      ],
+      "answers": [
+        "Island"
+      ]
+    },
+    {
+      "question": "In welchem Land können wir die berühmte Winkelgasse und die Große Halle von Hogwarts in den originalen Harry-Potter-Filmstudios besuchen?",
+      "letter": "W",
+      "feedback": "Da waren wir ja schon! Aber einmal durch die Winkelgasse schlendern ist eindeutig nicht genug. Und so ein Butterbier geht immer! ;)",
+      "type": "multiple",
+      "options": [
+        "Irland",
+        "USA",
+        "England",
+        "Schottland"
+      ],
+      "answers": [
+        "England"
+      ]
+    },
+    {
+      "question": "Und in welche dieser Länder wollen wir noch oder noch einmal reisen?",
+      "letter": "E",
+      "feedback": "Na sowas, genau das hätte ich auch angekreuzt! Wir brauchen definitiv mehr Urlaub, mehr Geld und einen unsterblichen Viano. :D",
+      "type": "multiple",
+      "options": [
+        "Alle",
+        "Alle",
+        "Alle",
+        "Alle"
+      ],
+      "answers": [
+        "Alle",
+        "Alle",
+        "Alle",
+        "Alle"
+      ]
+    },
+    {
+      "question": "Wenn wir morgen spontan in einen gemeinsamen Urlaub aufbrechen könnten, wohin würde es gehen?",
+      "letter": "H",
+      "feedback": "Eigentlich ist mir das Ziel ziemlich egal. Hauptsache, du sitzt neben mir. ❤️",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    }
+  ],
+  "audio": "Audio/tag21.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
+}

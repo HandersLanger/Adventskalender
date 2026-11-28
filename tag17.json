@@ -1,0 +1,146 @@
+{
+  "category": "Ein Wintermärchen im hohen Norden",
+  "solution": "NORDLICHT",
+  "questions": [
+    {
+      "question": "In welchem Land liegt das berühmte Weihnachtsmanndorf in Rovaniemi?",
+      "letter": "N",
+      "feedback": "Vielleicht sollten wir dem Weihnachtsmann mal einen Besuch abstatten. Ich hätte da ein paar Verbesserungsvorschläge für seine Geschenkepolitik.",
+      "type": "multiple",
+      "options": [
+        "Norwegen",
+        "Schweden",
+        "Finnland",
+        "Island"
+      ],
+      "answers": [
+        "Finnland"
+      ]
+    },
+    {
+      "question": "Wie lautet die alternative Bezeichnung für das Nordlicht?",
+      "letter": "O",
+      "feedback": "Hoffentlich bekommen wir dieses Naturschauspiel bald gemeinsam zu sehen. ❤️",
+      "type": "multiple",
+      "options": [
+        "Aurora Solaris",
+        "Aurora Borealis",
+        "Aurora Australis",
+        "Aurora Luna"
+      ],
+      "answers": [
+        "Aurora Borealis"
+      ]
+    },
+    {
+      "question": "Welche Tiere möchten wir bei unserem Lapplandurlaub vor einem Schlitten erleben?",
+      "letter": "R",
+      "feedback": "Ich bin gespannt, wie lange es dauert, bis wir unseren eigenen Rentieren Namen gegeben haben.",
+      "type": "multiple",
+      "options": [
+        "Elche",
+        "Pferde",
+        "Alpakas",
+        "Rentiere"
+      ],
+      "answers": [
+        "Rentiere"
+      ]
+    },
+    {
+      "question": "In welchem skandinavischen Land befinden sich die berühmten Lofoten?",
+      "letter": "D",
+      "feedback": "Berge, Meer und traumhafte Landschaften. Ich sehe uns da schon mit dem Viano stehen!",
+      "type": "multiple",
+      "options": [
+        "Norwegen",
+        "Schweden",
+        "Dänemark",
+        "Finnland"
+      ],
+      "answers": [
+        "Norwegen"
+      ]
+    },
+    {
+      "question": "Welche Tiere kann man in Skandinavien mit etwas Glück in freier Wildbahn beobachten?",
+      "letter": "L",
+      "feedback": "Ich höre dich jetzt schon durchs Auto schreien: „DAAAA! EIN ELCH!!!“",
+      "type": "multiple",
+      "options": [
+        "Kängurus",
+        "Giraffen",
+        "Elche",
+        "Zebras"
+      ],
+      "answers": [
+        "Elche"
+      ]
+    },
+    {
+      "question": "Welche besondere Unterkunft möchten wir bei unserem Lapplandurlaub ausprobieren?",
+      "letter": "I",
+      "feedback": "Draußen eisige Kälte, drinnen ein warmes Bett und über uns die Nordlichter. Klingt nach einem ziemlich guten Plan, oder?",
+      "type": "multiple",
+      "options": [
+        "Baumhaus",
+        "Eishotel",
+        "Hausboot",
+        "Hütte mit Panorama-Glasdach"
+      ],
+      "answers": [
+        "Hütte mit Panorama-Glasdach"
+      ]
+    },
+    {
+      "question": "In welchem Land hat sich das heutige Luciafest mit seinen traditionellen Lichterumzügen entwickelt?",
+      "letter": "C",
+      "feedback": "Ein bisschen skandinavische Weihnachtsstimmung können wir uns auch jetzt schon nach Hause holen.",
+      "type": "multiple",
+      "options": [
+        "Schweden",
+        "Norwegen",
+        "Dänemark",
+        "Island"
+      ],
+      "answers": [
+        "Schweden"
+      ]
+    },
+    {
+      "question": "Welche weitere tierische Schlittenfahrt möchten wir in Lappland unternehmen?",
+      "letter": "H",
+      "feedback": "Ob die wohl merken, wenn nach der Schlittenfahrt zwei Huskys fehlen? :D",
+      "type": "multiple",
+      "options": [
+        "Mit Ponys",
+        "mit Huskys",
+        "mit Eseln",
+        "mit Alpakas"
+      ],
+      "answers": [
+        "mit Huskys"
+      ]
+    },
+    {
+      "question": "Was könnte einen Urlaub in Lappland noch schöner machen?",
+      "letter": "T",
+      "feedback": "Ich freue mich jetzt schon auf dieses Abenteuer mit dir. Irgendwann liegen wir gemeinsam unter diesem Glasdach und denken daran zurück, wie wir damals noch davon geträumt haben. ❤️",
+      "type": "multiple",
+      "options": [
+        "Nordlichter direkt über unserem Bett",
+        "Ganz viele tierische Begegnungen",
+        "Kuscheln in einer verschneiten Winterlandschaft",
+        "Das alles gemeinsam mit meinem Süßi erleben"
+      ],
+      "answers": [
+        "Nordlichter direkt über unserem Bett",
+        "Ganz viele tierische Begegnungen",
+        "Kuscheln in einer verschneiten Winterlandschaft",
+        "Das alles gemeinsam mit meinem Süßi erleben"
+      ]
+    }
+  ],
+  "audio": "Audio/tag17.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
+}

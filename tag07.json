@@ -1,0 +1,107 @@
+{
+  "category": "Zwölf Hufe und drei Persönlichkeiten",
+  "solution": "PFERDELIEBE",
+  "questions": [
+    {
+      "question": "Welches Pferd hat den größten Dickkopf?",
+      "letter": "P",
+      "feedback": "Absolut richtig! Diskutieren zwecklos. Die Entscheidung wurde bereits getroffen.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches Pferd ist am verfressensten?",
+      "letter": "F",
+      "feedback": "Richtig! Ein leerer Futtertrog ist schließlich ein persönlicher Angriff.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches Pferd macht aus einer Kleinigkeit das größte Drama?",
+      "letter": "E",
+      "feedback": "Richtig! Hollywood sucht noch talentierte Nachwuchsschauspieler.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches Pferd würde sich am ehesten vor seiner eigenen Mähne erschrecken?",
+      "letter": "R",
+      "feedback": "Richtig! Achtung, Lebensgefahr! Das war gestern aber noch nicht da!",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches Pferd ist die größte Schmusebacke?",
+      "letter": "D",
+      "feedback": "Richtig! Ein Herz auf vier Hufen mit eingebauter Kuschelfunktion. ❤️",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches Pferd ist am neugierigsten und muss grundsätzlich alles untersuchen?",
+      "letter": "E",
+      "feedback": "Richtig! Die Qualitätskontrolle im Stall ist damit sichergestellt.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches Pferd hält sich selbst für den Chef der Herde?",
+      "letter": "L",
+      "feedback": "Richtig! Beschwerden bitte direkt an die Geschäftsführung richten.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches Pferd würde sich unmittelbar nach dem Putzen im größten Matschloch wälzen?",
+      "letter": "I",
+      "feedback": "Richtig! Stundenlange Arbeit, innerhalb von Sekunden fachgerecht vernichtet.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches Pferd würde am liebsten den ganzen Tag auf der Koppel verbringen und nichts tun?",
+      "letter": "E",
+      "feedback": "Richtig! Work-Life-Balance wurde hier definitiv verstanden.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches Pferd merkt am schnellsten, wenn du einen schlechten Tag hast?",
+      "letter": "B",
+      "feedback": "Richtig! Manchmal braucht es keine Worte, sondern einfach eine warme Pferdenase. ❤️",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches Pferd hat dich am besten erzogen?",
+      "letter": "E",
+      "feedback": "Richtig! Bei den Katzen hat es ja auch schon hervorragend funktioniert. :D",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    }
+  ],
+  "audio": "Audio/tag07.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
+}

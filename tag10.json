@@ -1,0 +1,83 @@
+{
+  "category": "Willkommen im Ödland!",
+  "solution": "VAULT",
+  "questions": [
+    {
+      "question": "An welchem Datum fand in der Fallout-Welt der Große Krieg statt?",
+      "letter": "V",
+      "feedback": "Richtig! Ein ziemlich schlechter Tag für die Menschheit, aber der Beginn eines unserer gemeinsamen Gaming-Hobbys.",
+      "type": "multiple",
+      "options": [
+        "23.10.2076",
+        "23.10.2077",
+        "24.10.2077",
+        "23.11.2077"
+      ],
+      "answers": [
+        "23.10.2077"
+      ]
+    },
+    {
+      "question": "Wie heißt die Hauptwährung in Fallout 76?",
+      "letter": "A",
+      "feedback": "Richtig! Endlich ein Spiel, in dem sich das Sammeln von Müll finanziell lohnt.",
+      "type": "multiple",
+      "options": [
+        "Vorkriegsgeld",
+        "Goldbarren",
+        "Kronkorken",
+        "Nuka-Cola-Marken"
+      ],
+      "answers": [
+        "Kronkorken"
+      ]
+    },
+    {
+      "question": "Wie heißt der tragbare Computer, den man in Fallout am Handgelenk trägt?",
+      "letter": "U",
+      "feedback": "Richtig! Eigentlich auch eine ganz schöne Geschenkidee. Allerdings etwas unpraktisch beim Schlafen.",
+      "type": "multiple",
+      "options": [
+        "Vault-Boy",
+        "Pip-Boy",
+        "Robo-Boy",
+        "Power-Boy"
+      ],
+      "answers": [
+        "Pip-Boy"
+      ]
+    },
+    {
+      "question": "In welchem US-Bundesstaat spielt Fallout 76 hauptsächlich?",
+      "letter": "L",
+      "feedback": "Richtig! Country Roads, take me home ... 🎵",
+      "type": "multiple",
+      "options": [
+        "Virginia",
+        "Ohio",
+        "Kentucky",
+        "West Virginia"
+      ],
+      "answers": [
+        "West Virginia"
+      ]
+    },
+    {
+      "question": "Welchen lateinischen Wahlspruch verwendet die Stählerne Bruderschaft in Fallout?",
+      "letter": "T",
+      "feedback": "Richtig! Gemeinsam würden wir natürlich auch die Apokalypse überstehen. ❤️",
+      "type": "multiple",
+      "options": [
+        "Carpe Diem",
+        "Ad Victoriam",
+        "Memento Mori",
+        "Veni Vidi Vici"
+      ],
+      "answers": [
+        "Ad Victoriam"
+      ]
+    }
+  ],
+  "audio": "Audio/tag10.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
+}

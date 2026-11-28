@@ -1,0 +1,98 @@
+{
+  "category": "Unsere flauschigen Mitbewohner",
+  "solution": "SAMTPFOTEN",
+  "questions": [
+    {
+      "question": "Welcher Kater/Katze ist am frechsten?",
+      "letter": "S",
+      "feedback": "Absolut richtig! Das Vorstrafenregister spricht für sich.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welcher Kater/Katze ist am verfressensten?",
+      "letter": "A",
+      "feedback": "Richtig! Seit mindestens fünf Minuten nichts gegessen. Ein klarer Fall von Vernachlässigung.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welcher Kater/Katze ist unser zuverlässiger Nachtwächter?",
+      "letter": "M",
+      "feedback": "Richtig! Für die nächtliche Sicherheit ist gesorgt. Für unseren Schlaf eher weniger.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welcher Kater/Katze ist die größte Schlafmütze?",
+      "letter": "T",
+      "feedback": "Korrekt! 18 Stunden Schlaf sind schließlich kein Zuckerschlecken.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welcher Kater/Katze ist die größte Schmusebacke?",
+      "letter": "P",
+      "feedback": "Richtig! Kuscheln ist keine Bitte, sondern eine Dienstanweisung.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welcher Kater/Katze ist die größte Dramaqueen?",
+      "letter": "F",
+      "feedback": "Genau! Der Oscar für die beste dramatische Hauptrolle geht an ...",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welcher Kater/Katze hat uns am besten erzogen?",
+      "letter": "O",
+      "feedback": "Richtig! Schön, dass du deine Position in der Rangordnung kennst.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welcher Kater/Katze würde uns für eine Packung Leckerlis verkaufen?",
+      "letter": "T",
+      "feedback": "Genau das habe ich auch gedacht! Loyalität endet offenbar am Futternapf.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welcher Kater/Katze würde am ehesten die Weltherrschaft an sich reißen?",
+      "letter": "E",
+      "feedback": "Richtig! Die Vorbereitungen laufen bereits. Wir sind lediglich das Bodenpersonal.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welcher Kater/Katze hätte am meisten über uns zu erzählen, wenn unsere Tiere sprechen könnten?",
+      "letter": "N",
+      "feedback": "Die Katzenjury hat deine Aussage geprüft. Du darfst weiterhin als Dosenöffnerin tätig sein.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    }
+  ],
+  "audio": "Audio/tag03.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
+}

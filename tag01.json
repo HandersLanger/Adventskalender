@@ -1,0 +1,89 @@
+{
+  "category": "Unsere gemeinsamen Reisen",
+  "solution": "ABENTEUER",
+  "questions": [
+    {
+      "question": "Welches unserer bisherigen gemeinsamen Abenteuer würdest du am liebsten noch einmal erleben?",
+      "letter": "A",
+      "feedback": "Genau das habe ich auch gedacht! Du kannst wohl Gedanken lesen.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Was war die lustigste Situation, die wir jemals im Urlaub erlebt haben?",
+      "letter": "B",
+      "feedback": "Haha! Ich muss jetzt noch darüber lachen.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welche Landschaft hat dich auf unseren Reisen am meisten beeindruckt?",
+      "letter": "E",
+      "feedback": "Richtig! Wobei du natürlich immer die schönste Aussicht bist.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Bei welchem gemeinsamen Erlebnis hast du deine Komfortzone verlassen?",
+      "letter": "N",
+      "feedback": "Absolut richtig! Ich bin immer noch stolz auf dich.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Was war unsere bisher größte Urlaubspanne?",
+      "letter": "T",
+      "feedback": "Das war keine Panne! Das war ein ungeplanter Programmpunkt.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welcher gemeinsame Moment hätte eine Szene in einem Kinofilm sein können?",
+      "letter": "E",
+      "feedback": "Hollywood hat bereits Interesse angemeldet.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Was war das Verrückteste, das wir bisher zusammen gemacht haben?",
+      "letter": "U",
+      "feedback": "Woher weißt du das?! Warst du etwa dabei?",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "An welchem Ort auf unseren bisherigen Reisen wärst du gerne länger geblieben?",
+      "letter": "E",
+      "feedback": "Verstanden. Der nächste Urlaub wird einfach länger!",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Wenn du ein Buch über unsere bisherigen Abenteuer schreiben würdest, welchen Titel hätte es?",
+      "letter": "R",
+      "feedback": "Bestsellerpotenzial! Aber bitte nicht wieder Dark Romance.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    }
+  ],
+  "audio": "Audio/tag01.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
+}

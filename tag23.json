@@ -1,0 +1,116 @@
+{
+  "category": "Weißt du noch, damals …?",
+  "solution": "ERINNERUNGEN",
+  "questions": [
+    {
+      "question": "Welcher unserer gemeinsamen Urlaube hat dich bisher am glücklichsten gemacht?",
+      "letter": "E",
+      "feedback": "Das Schöne ist, dass wir unseren schönsten Urlaub vielleicht noch gar nicht erlebt haben.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches meiner Geschenke hat dich bisher am meisten überrascht?",
+      "letter": "R",
+      "feedback": "Mission erfolgreich! Deine überraschten Gesichtsausdrücke sind für mich sowieso unbezahlbar.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Bei welchem gemeinsamen Erlebnis hast du so sehr gelacht, dass dir die Tränen kamen?",
+      "letter": "I",
+      "feedback": "Ich glaube, wir könnten mittlerweile ein ganzes Buch mit unseren Lachanfällen füllen.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches gemeinsame Foto von uns ist dein absolutes Lieblingsbild?",
+      "letter": "N",
+      "feedback": "Bei meinem außergewöhnlichen Talent als Fotograf ist die Auswahl natürlich riesig. :D",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welche unserer tierischen Begegnungen im Urlaub wirst du niemals vergessen?",
+      "letter": "N",
+      "feedback": "Puffins!!! Sorry, das musste einfach noch mal sein.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welches Konzert, welche Show oder welche Veranstaltung, die wir gemeinsam besucht haben, ist dir besonders in Erinnerung geblieben?",
+      "letter": "E",
+      "feedback": "Davon brauchen wir definitiv noch mehr. Gemeinsame Erlebnisse sind einfach die besten Geschenke.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Bei welcher gemeinsamen Unternehmung hast du gedacht: Wir beide sind doch nicht ganz normal?",
+      "letter": "R",
+      "feedback": "Normal können andere. Wir haben wenigstens Spaß dabei!",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welcher gemeinsame Moment war besonders romantisch, obwohl er überhaupt nicht geplant war?",
+      "letter": "U",
+      "feedback": "Die schönsten Momente brauchen eben manchmal überhaupt keinen Plan. ❤️",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "An welchen besonderen Moment mit unseren Tieren erinnerst du dich am liebsten zurück?",
+      "letter": "N",
+      "feedback": "Unsere kleinen und großen Fellnasen haben unser Leben so sehr bereichert. Das kann man mit keinem Geld der Welt aufwiegen. Ich würde mich jederzeit wieder für jedes einzelne unserer Tiere entscheiden. ❤️",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welche gemeinsame Entscheidung würdest du rückblickend genauso wieder treffen?",
+      "letter": "G",
+      "feedback": "Gut, dass wir damals auf unser Bauchgefühl gehört haben. Wobei unser Bauchgefühl uns verdächtig häufig zu weiteren Tieren führt.",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Welcher Moment aus diesem Jahr hat dich besonders glücklich gemacht?",
+      "letter": "E",
+      "feedback": "Ich hoffe, dass ich zumindest einen kleinen Teil dazu beitragen konnte. ❤️",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    },
+    {
+      "question": "Wenn du einen einzigen Tag unserer bisherigen Beziehung noch einmal erleben könntest, welcher wäre es?",
+      "letter": "N",
+      "feedback": "Ich würde am liebsten unsere gesamte Geschichte noch einmal erleben. Aber noch viel lieber möchte ich wissen, wie sie weitergeht. Ich liebe dich, Sweetie! ❤️",
+      "type": "text",
+      "answers": [],
+      "options": [],
+      "acceptAny": true
+    }
+  ],
+  "audio": "Audio/tag23.mp3",
+  "message": "Viel Spaß mit deiner musikalischen Überraschung! ❤️"
+}
