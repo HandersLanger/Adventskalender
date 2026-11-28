@@ -8,4 +8,4 @@ const firebaseConfig = {
   appId: "1:768116345127:web:1080d38e6d10c6a5868102",
   measurementId: "G-XYVP7Y20FB"
 };
-export const config = {apiKey:'',authDomain:'',projectId:'',appId:''};
+export const config = firebaseConfig;
